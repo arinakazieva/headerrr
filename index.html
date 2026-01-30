@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КанцПарк - Интернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <div class="location">
+                    <svg class="icon-location" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M8 0C5.24 0 3 2.24 3 5C3 8.5 8 14 8 14C8 14 13 8.5 13 5C13 2.24 10.76 0 8 0ZM8 6.5C7.17 6.5 6.5 5.83 6.5 5C6.5 4.17 7.17 3.5 8 3.5C8.83 3.5 9.5 4.17 9.5 5C9.5 5.83 8.83 6.5 8 6.5Z" fill="#333"/>
+                    </svg>
+                    <span>Махачкала</span>
+                </div>
+            </div>
+            <div class="top-bar-center">
+                <a href="#" class="top-link">Магазины</a>
+                <a href="#" class="top-link dropdown">
+                    Покупателям
+                    <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12">
+                        <path d="M2 4L6 8L10 4" stroke="#333" stroke-width="1.5" fill="none"/>
+                    </svg>
+                </a>
+                <a href="#" class="top-link dropdown">
+                    Юридическим лицам
+                    <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12">
+                        <path d="M2 4L6 8L10 4" stroke="#333" stroke-width="1.5" fill="none"/>
+                    </svg>
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <a href="tel:88009999999" class="phone">8-800-999-99-99 <span class="phone-time">(с 03:00 до 22:00)</span></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-text">КанцПарк</span>
+                </div>
+
+                <div class="search-box">
+                    <input type="text" class="search-input" placeholder="Быстрый поиск">
+                    <button class="search-button">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M9 17C13.4183 17 17 13.4183 17 9C17 4.58172 13.4183 1 9 1C4.58172 1 1 4.58172 1 9C1 13.4183 4.58172 17 9 17Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M19 19L14.65 14.65" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="header-actions">
+                    <a href="#" class="header-action">
+                        <div class="action-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.03L12 21.35Z" stroke="#333" stroke-width="1.5" fill="none"/>
+                            </svg>
+                            <span class="badge">3</span>
+                        </div>
+                        <span class="action-text">Избранное</span>
+                    </a>
+
+                    <a href="#" class="header-action">
+                        <div class="action-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="action-text">Сравнить</span>
+                    </a>
+
+                    <a href="#" class="header-action">
+                        <div class="action-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 2L7.17 4H3C1.9 4 1 4.9 1 6V20C1 21.1 1.9 22 3 22H21C22.1 22 23 21.1 23 20V6C23 4.9 22.1 4 21 4H16.83L15 2H9Z" stroke="#333" stroke-width="1.5" fill="none"/>
+                                <circle cx="9" cy="17" r="3" stroke="#333" stroke-width="1.5" fill="none"/>
+                            </svg>
+                            <span class="badge badge-red">7</span>
+                        </div>
+                        <span class="action-text">Корзина</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <button class="catalog-button">
+                    <svg class="menu-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M2 4H18M2 10H18M2 16H18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>Каталог</span>
+                </button>
+
+                <div class="nav-links">
+                    <a href="#" class="nav-link">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect x="3" y="3" width="14" height="14" rx="1" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                        <span>Бумажная продукция</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M3 6L10 2L17 6V14C17 14.5304 16.7893 15.0391 16.4142 15.4142C16.0391 15.7893 15.5304 16 15 16H5C4.46957 16 3.96086 15.7893 3.58579 15.4142C3.21071 15.0391 3 14.5304 3 14V6Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                        <span>Товары для школы</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L3 7V17L10 12L17 17V7L10 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                        <span>Товары для творчества</span>
+                    </a>
+                    <a href="#" class="nav-link">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect x="2" y="4" width="16" height="12" rx="1" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                        <span>Товары для торговли</span>
+                    </a>
+                    <a href="#" class="nav-link promo">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2L12.5 7.5L18 8L14 12.5L15.5 18L10 15L4.5 18L6 12.5L2 8L7.5 7.5L10 2Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        </svg>
+                        <span>Скидки и акции</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</body>
+</html>
